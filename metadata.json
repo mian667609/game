@@ -1,0 +1,5 @@
+{
+  "name": "贪吃蛇大冒险",
+  "description": "一个经典且现代化的 Web 端贪吃蛇小游戏，支持多种难度和精美动画。",
+  "requestFramePermissions": []
+}
